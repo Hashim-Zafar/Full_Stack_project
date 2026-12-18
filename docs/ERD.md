@@ -8,6 +8,10 @@ Two more entities appear in the diagram but are not tables of this project:
 
 Dashed lines are logical links: `user_id` and `professional_id` hold the ids, but there is no foreign-key constraint, because staff live in code and users live in Supabase's separate `auth` schema.
 
+![Database ERD](ERD.png)
+
+<details><summary>Mermaid source</summary>
+
 ```mermaid
 erDiagram
   AUTH_USERS ||..o{ BOOKINGS : makes
@@ -53,6 +57,8 @@ erDiagram
     enum type
   }
 ```
+
+</details>
 
 ## Relationships
 

@@ -8,7 +8,7 @@ Customers pick services, choose a professional (or "any"), pick a free time slot
 
 - `backend/` — NestJS + TypeScript API, Drizzle ORM, Supabase Postgres, Supabase Auth token check
 - `frontend/` — Next.js (JavaScript/JSX), CSS Modules with design tokens, Zustand, Supabase Auth with Google
-- `docs/ERD.md` — database ERD
+- `docs/ERD.png` — database ERD (notes in `docs/ERD.md`)
 
 ## Run locally
 
