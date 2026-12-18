@@ -1,0 +1,54 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text);
+  transition:
+    transform var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard);
+}
+
+.iconButton:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.iconButton:active {
+  transform: scale(0.98);
+}
+
+.sm {
+  width: var(--control-sm);
+  height: var(--control-sm);
+}
+
+.md {
+  width: var(--control-md);
+  height: var(--control-md);
+}
+
+.lg {
+  width: var(--control-lg);
+  height: var(--control-lg);
+}
+
+.white {
+  background: var(--color-white);
+}
+
+.white:hover {
+  background: var(--color-200);
+}
+
+.surface {
+  background: var(--color-200);
+}
+
+.surface:hover {
+  background: var(--color-100);
+  border-color: var(--color-600);
+}

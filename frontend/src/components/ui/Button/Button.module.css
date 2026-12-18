@@ -1,0 +1,82 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-md);
+  line-height: 20px;
+  transition:
+    transform var(--duration-fast) var(--ease-standard),
+    filter var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.button:disabled {
+  opacity: 0.55;
+}
+
+/* Main call to action (Continue, Confirm booking) */
+.primary {
+  width: 100%;
+  padding: 10px var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: var(--fw-bold);
+}
+
+.primary:not(:disabled):hover {
+  filter: brightness(0.97);
+}
+
+.primary:not(:disabled):active {
+  transform: scale(0.99);
+}
+
+/* Neutral choice in dialogs */
+.secondary {
+  height: var(--control-xl);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  font-weight: var(--fw-semibold);
+}
+
+.secondary:hover {
+  background: var(--color-hover);
+}
+
+/* Destructive / confirming choice in dialogs */
+.danger {
+  height: var(--control-xl);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: var(--fw-semibold);
+}
+
+.danger:hover {
+  filter: brightness(0.95);
+}
+
+/* Large white option button (e.g. "Continue with Google") */
+.soft {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  gap: var(--space-3);
+}
+
+.soft:not(:disabled):hover {
+  background: var(--color-200);
+}

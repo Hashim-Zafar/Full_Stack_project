@@ -1,0 +1,121 @@
+/* ---------- Category tabs ---------- */
+.tabsBar {
+  position: sticky;
+  top: var(--actionContainer-height);
+  z-index: var(--z-sticky);
+  width: 100%;
+}
+
+.tabsScroller {
+  width: 100%;
+  overflow: auto hidden;
+  white-space: nowrap;
+  background: var(--color-bg);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabsScroller::-webkit-scrollbar {
+  display: none;
+}
+
+.tabs {
+  display: inline-flex;
+  gap: 10px;
+}
+
+.tab {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-2xl);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-nav-text);
+  transition:
+    background-color var(--duration-medium) var(--ease-standard),
+    color var(--duration-medium) var(--ease-standard);
+}
+
+.tab:not(.tabActive):hover {
+  background: var(--color-400);
+  box-shadow: var(--shadow-pill);
+}
+
+.tabActive {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  box-shadow: var(--shadow-pill);
+}
+
+/* ---------- Catalog ---------- */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-9);
+  width: 100%;
+}
+
+.catalog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+  width: 100%;
+}
+
+.category {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  scroll-margin-top: calc(var(--actionContainer-height) + 56px);
+}
+
+/* ---------- Service card ---------- */
+.card {
+  position: relative;
+  width: 100%;
+  padding-bottom: var(--space-8);
+  border-bottom: 2px solid var(--color-gray-100);
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-6);
+  padding-right: var(--space-12);
+}
+
+.softText {
+  color: var(--color-text-soft);
+}
+
+.price {
+  color: var(--color-gray-700);
+}
+
+.toggle {
+  position: absolute;
+  right: 0;
+  bottom: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--control-lg);
+  height: var(--control-lg);
+  border: 2px solid var(--color-gray-200);
+  border-radius: var(--radius-full);
+  transition: all var(--duration-base) var(--ease-in-out);
+}
+
+.toggleActive {
+  border-color: var(--color-200);
+  background: var(--color-800);
+  color: var(--color-on-accent);
+}
+
+.toggleIcon {
+  width: var(--icon-md);
+  height: var(--icon-md);
+}

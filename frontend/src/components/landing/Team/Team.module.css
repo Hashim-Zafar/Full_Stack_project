@@ -1,0 +1,97 @@
+.section {
+  margin-top: var(--space-20);
+}
+
+.header {
+  margin-bottom: var(--space-12);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .header {
+    margin-bottom: var(--space-16);
+  }
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    gap: var(--space-10);
+  }
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-base);
+}
+
+.photoFrame {
+  position: relative;
+  width: 100%;
+  height: 360px;
+}
+
+@media (min-width: 640px) {
+  .photoFrame {
+    height: 420px;
+  }
+}
+
+@media (min-width: 768px) {
+  .photoFrame {
+    height: 360px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .photoFrame {
+    height: 420px;
+  }
+}
+
+.photo {
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--duration-slower) var(--ease-out);
+}
+
+.card:hover .photo {
+  transform: scale(1.02);
+}
+
+.caption {
+  padding: var(--space-5) var(--space-6);
+  border-top: 1px solid var(--color-divider-soft);
+  text-align: center;
+}
+
+.name {
+  font-size: var(--fs-6xl);
+  line-height: var(--lh-tight);
+  color: var(--color-text);
+}
+
+.role {
+  margin-top: var(--space-1);
+  font-size: var(--fs-md);
+  color: var(--color-accent-90);
+}

@@ -1,0 +1,231 @@
+/* ---------- Desktop panel ---------- */
+.panel {
+  position: sticky;
+  top: var(--actionContainer-height);
+  display: flex;
+  flex-direction: column;
+  height: min(460px, calc(100svh - var(--actionContainer-height) - var(--space-4)));
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-3xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card-lg);
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  line-height: 20px;
+  color: var(--color-text);
+}
+
+.count {
+  font-size: var(--fs-xs);
+  line-height: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.professionalLine {
+  overflow: hidden;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  line-height: var(--space-4);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.professionalValue {
+  font-size: inherit;
+  font-weight: var(--fw-extrabold);
+  color: var(--color-text);
+}
+
+.scrollArea {
+  flex: 1;
+  overflow: hidden auto;
+}
+
+.content {
+  padding: 18px var(--space-5);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+}
+
+.emptyText {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: var(--z-raised);
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.totalRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.totalLabel {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-muted);
+}
+
+.totalValue {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-extrabold);
+  color: var(--color-text);
+}
+
+/* ---------- Cart item ---------- */
+.item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-300);
+  box-shadow: var(--shadow-card-sm);
+}
+
+.itemInfo {
+  min-width: 0;
+}
+
+.itemTitle {
+  overflow: hidden;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 20px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--color-text);
+}
+
+.itemTime {
+  margin-top: 6px;
+  font-size: var(--fs-xs);
+  line-height: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.itemActions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+}
+
+.itemPrice {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  line-height: 18px;
+  color: var(--color-text);
+}
+
+.removeIcon {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  color: var(--color-accent);
+}
+
+/* ---------- Mobile bar ---------- */
+.mobileWrap {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: var(--z-cart-bar);
+  padding: 10px var(--space-3);
+  padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  background: var(--overlay-glass);
+  backdrop-filter: blur(var(--blur-lg));
+}
+
+.mobileBar {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-3xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+}
+
+.mobileTop {
+  padding: var(--space-3) 14px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.mobileProfessional {
+  margin-bottom: 10px;
+  font-weight: var(--fw-bold);
+}
+
+.mobileStats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.mobileStat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.mobileStatLabel {
+  font-weight: var(--fw-semibold);
+  line-height: 14px;
+  color: var(--color-text-muted);
+}
+
+.mobileStatValue {
+  font-weight: var(--fw-extrabold);
+  line-height: 18px;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+.mobileBottom {
+  padding: var(--space-3) 14px;
+}

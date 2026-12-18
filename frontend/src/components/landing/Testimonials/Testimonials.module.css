@@ -1,0 +1,89 @@
+.section {
+  margin-top: var(--space-20);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-10);
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+.card {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+@media (min-width: 640px) {
+  .card {
+    padding: var(--space-5);
+  }
+}
+
+.quoteMark {
+  font-size: var(--fs-4xl);
+  line-height: var(--lh-none);
+  color: var(--color-accent);
+}
+
+.review {
+  margin-top: var(--space-2);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text-85);
+}
+
+.name {
+  margin-top: var(--space-3);
+  font-size: var(--fs-sm);
+  color: var(--color-accent);
+}
+
+.photoFrame {
+  position: relative;
+  width: 100%;
+  height: 190px;
+  margin-top: var(--space-4);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 640px) {
+  .photoFrame {
+    height: 220px;
+  }
+}
+
+@media (min-width: 768px) {
+  .photoFrame {
+    height: 280px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .photoFrame {
+    height: 320px;
+  }
+}
+
+.photo {
+  object-fit: cover;
+}

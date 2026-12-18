@@ -1,0 +1,70 @@
+.heading {
+  line-height: var(--lh-tight);
+  font-weight: var(--fw-semibold);
+}
+
+.line {
+  display: block;
+  font-size: inherit;
+  line-height: var(--lh-snug);
+  color: var(--color-text);
+}
+
+.accent {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.plain {
+  font-weight: var(--fw-medium);
+}
+
+/* ----- Sizes (mobile → md → lg) ----- */
+.sm {
+  font-size: var(--fs-9xl);
+}
+.md {
+  font-size: var(--fs-10xl);
+}
+.lg {
+  font-size: var(--fs-10xl);
+}
+.xl {
+  font-size: var(--fs-10xl);
+}
+.xxl {
+  font-size: var(--fs-11xl);
+}
+
+@media (min-width: 768px) {
+  .sm {
+    font-size: var(--fs-11xl);
+  }
+  .md {
+    font-size: var(--fs-13xl);
+  }
+  .lg {
+    font-size: var(--fs-14xl);
+  }
+  .xl {
+    font-size: var(--fs-14xl);
+  }
+  .xxl {
+    font-size: var(--fs-16xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .xl {
+    font-size: var(--fs-16xl);
+  }
+}
+
+/* ----- Tones ----- */
+.inverse .line {
+  color: var(--color-white);
+}
+
+.inverse .accent {
+  color: var(--white-90);
+}

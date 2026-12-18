@@ -1,0 +1,229 @@
+.spacer {
+  height: var(--header-height);
+}
+
+.header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: var(--z-header);
+}
+
+/* Shared inner width for both rows */
+.topBarInner,
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .topBarInner,
+  .inner {
+    padding-inline: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .topBarInner,
+  .inner {
+    padding-inline: var(--space-8);
+  }
+}
+
+/* ---------- Top info bar ---------- */
+.topBar {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.topBarInner {
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+  color: var(--color-950);
+}
+
+.topBarItem {
+  opacity: 0.9;
+}
+
+.topBarContact {
+  display: none;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .topBarContact {
+    display: flex;
+  }
+}
+
+/* ---------- Main bar ---------- */
+.bar {
+  position: relative;
+  background: var(--color-bg);
+}
+
+.inner {
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding-block: var(--space-5);
+  }
+}
+
+.links {
+  display: none;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .links {
+    display: flex;
+  }
+}
+
+.link {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-80);
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Shared pill look for the Book Now link and hamburger */
+.bookNow,
+.menuButton {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--white-45);
+  box-shadow: var(--shadow-xs);
+}
+
+.bookNow:hover,
+.menuButton:hover {
+  background: var(--white-65);
+}
+
+.bookNow {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--color-950);
+}
+
+@media (min-width: 768px) {
+  .bookNow {
+    display: inline-flex;
+  }
+}
+
+.bookNowIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: var(--radius-full);
+  background: var(--color-accent-10);
+  color: var(--color-accent);
+}
+
+.divider {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--color-border-soft);
+  pointer-events: none;
+}
+
+/* ---------- Mobile menu ---------- */
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--control-xl);
+  height: var(--control-xl);
+  color: var(--color-accent);
+}
+
+.menuBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-menu-backdrop);
+  background: var(--overlay-light);
+  cursor: default;
+}
+
+.menuDropdown {
+  position: absolute;
+  inset-inline: 0;
+  top: 100%;
+  z-index: var(--z-menu);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+}
+
+.menuCard {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--white-70);
+  padding: var(--space-4);
+  backdrop-filter: blur(var(--blur-glass));
+}
+
+.menuLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+}
+
+.menuLink {
+  text-align: center;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-90);
+}
+
+.menuBookNow {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--space-3);
+  padding: 10px var(--space-4);
+  border-radius: var(--radius-full);
+  background: var(--color-accent-soft);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--color-accent);
+}
+
+@media (min-width: 768px) {
+  .menuButton,
+  .menuBackdrop,
+  .menuDropdown {
+    display: none;
+  }
+}

@@ -1,0 +1,35 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  padding-bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
+}
+
+.brand {
+  background: var(--overlay-brand);
+  backdrop-filter: blur(var(--blur-md));
+}
+
+.dark {
+  background: var(--overlay-medium);
+  backdrop-filter: blur(var(--blur-sm));
+}
+
+.solid {
+  background: var(--overlay-brand-strong);
+}
+
+.modal {
+  z-index: var(--z-modal);
+}
+
+.dialog {
+  z-index: var(--z-dialog);
+}
+
+.panel {
+  width: 100%;
+}

@@ -1,0 +1,17 @@
+"use client";
+
+import { useEffect } from "react";
+
+/** Calls `onEscape` when Escape is pressed, while `enabled` is true. */
+export function useEscapeKey(onEscape, enabled = true) {
+  useEffect(() => {
+    if (!enabled) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") onEscape();
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [onEscape, enabled]);
+}

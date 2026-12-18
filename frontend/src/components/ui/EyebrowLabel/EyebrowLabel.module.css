@@ -1,0 +1,11 @@
+.eyebrow {
+  font-size: var(--fs-sm);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent);
+}
+
+@media (min-width: 768px) {
+  .eyebrow {
+    font-size: var(--fs-md);
+  }
+}

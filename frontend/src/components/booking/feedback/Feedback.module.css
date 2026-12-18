@@ -1,0 +1,85 @@
+/* ---------- Notice banner ---------- */
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: var(--space-3) 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.noticeDot {
+  flex-shrink: 0;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: var(--radius-full);
+  background: var(--color-danger);
+}
+
+.noticeText {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+}
+
+/* ---------- Success overlay ---------- */
+.successCard {
+  width: 92%;
+  max-width: 24rem;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-300);
+  color: var(--color-text);
+  box-shadow: var(--shadow-xl);
+  animation: successIn 220ms ease-out both;
+}
+
+.successTitle {
+  margin-top: var(--space-4);
+  text-align: center;
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+}
+
+.successText {
+  margin-top: var(--space-1);
+  text-align: center;
+  font-size: var(--fs-md);
+  color: var(--color-text-muted);
+}
+
+.progressTrack {
+  width: 100%;
+  height: var(--space-2);
+  margin-top: var(--space-5);
+  overflow: hidden;
+  border-radius: var(--radius-full);
+  background: var(--white-60);
+}
+
+.progressFill {
+  width: 100%;
+  height: 100%;
+  background: var(--color-accent);
+  transform: translateX(-100%);
+  animation: progressFill 900ms ease-out forwards;
+}
+
+@keyframes successIn {
+  from {
+    transform: translateY(10px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes progressFill {
+  to {
+    transform: translateX(0);
+  }
+}

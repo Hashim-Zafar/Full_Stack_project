@@ -1,0 +1,123 @@
+.section {
+  margin-top: var(--space-20);
+  padding-block: var(--space-20);
+}
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .intro {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-10);
+  }
+}
+
+.introHeading {
+  max-width: 520px;
+}
+
+.introCopy {
+  max-width: 420px;
+}
+
+.introText {
+  font-size: var(--fs-lg);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text-80);
+}
+
+.introCta {
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .introCopy {
+    text-align: right;
+  }
+
+  .introText {
+    font-size: var(--fs-xl);
+  }
+
+  .introCta {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-5);
+  }
+}
+
+/* ---------- Category list ---------- */
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-20);
+  color: var(--color-accent);
+}
+
+.categoryMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-5);
+  height: var(--space-5);
+  border: 1px solid var(--color-accent-40);
+  border-radius: var(--radius-full);
+}
+
+.categoryDot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+}
+
+.categoryDivider {
+  height: 1px;
+  margin-top: var(--space-4);
+  background: var(--color-divider-soft);
+}
+
+.priceGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .priceGrid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: var(--space-14);
+  }
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--color-divider-soft);
+}
+
+.priceText {
+  font-size: var(--fs-6xl);
+  line-height: var(--lh-tight);
+}
+
+@media (min-width: 768px) {
+  .priceText {
+    font-size: var(--fs-8xl);
+  }
+}
+
+.priceValue {
+  flex-shrink: 0;
+  color: var(--color-accent);
+}

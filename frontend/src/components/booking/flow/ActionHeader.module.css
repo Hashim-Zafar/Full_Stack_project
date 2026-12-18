@@ -1,0 +1,42 @@
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-bg);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.iconButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--control-lg);
+}
+
+.icon {
+  width: var(--icon-md);
+  height: var(--icon-md);
+}
+
+.smallTitle {
+  font-weight: var(--fw-bold);
+}
+
+@media (min-width: 640px) {
+  .iconButton {
+    width: var(--control-lg);
+  }
+
+  .icon {
+    width: var(--space-7);
+    height: var(--space-7);
+  }
+}

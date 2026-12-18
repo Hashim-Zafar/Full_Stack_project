@@ -1,0 +1,26 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 80svh;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  max-width: 28rem;
+  padding: var(--space-8) var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-3xl);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.title {
+  color: var(--color-950);
+}
+
+.message {
+  color: var(--color-text-muted);
+}

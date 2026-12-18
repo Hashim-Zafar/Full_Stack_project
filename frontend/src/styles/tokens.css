@@ -1,0 +1,219 @@
+/* =========================================================================
+   DESIGN TOKENS
+   Every value used by more than one component lives here.
+   Components only reference these variables — never raw hex codes or sizes.
+
+   Breakpoints (CSS variables cannot be used inside @media, so they are fixed):
+     sm 640px · md 768px · lg 1024px · xl 1280px
+   ========================================================================= */
+
+:root {
+  /* ---------- Brand palette ---------- */
+  --color-100: #fbf1eb; /* page background */
+  --color-200: #f8ece7; /* secondary background / cards */
+  --color-300: #f1e4e2; /* surface */
+  --color-400: #ddcac9; /* borders & dividers */
+  --color-500: #c3b0b9;
+  --color-600: #ad9292;
+  --color-700: #ddac9a; /* warm blush */
+  --color-800: #ab6f6c;
+  --color-900: #745b56; /* muted text */
+  --color-950: #3f2f35;
+  --color-1000: #150c0f; /* primary text */
+  --color-accent: #8a2154; /* brand / CTA */
+  --color-footer: #240012;
+
+  /* ---------- Neutrals ---------- */
+  --color-white: #ffffff;
+  --color-hover: #d3d3d3;
+  --color-nav-text: #333333;
+  --color-skeleton: #e5e5e5;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-900: #111827;
+  --color-ink: #111111;
+
+  /* ---------- Semantic colours ---------- */
+  --color-bg: var(--color-100);
+  --color-surface: var(--color-200);
+  --color-border: var(--color-400);
+  --color-text: var(--color-1000);
+  --color-text-muted: var(--color-900);
+  --color-text-soft: var(--color-gray-400);
+  --color-on-accent: var(--color-white);
+  --color-danger: #b42318;
+
+  /* Translucent tints */
+  --color-border-soft: color-mix(in oklab, var(--color-400) 70%, transparent);
+  --color-divider-soft: color-mix(in oklab, var(--color-400) 60%, transparent);
+  --color-text-80: color-mix(in oklab, var(--color-text) 80%, transparent);
+  --color-text-85: color-mix(in oklab, var(--color-text) 85%, transparent);
+  --color-text-90: color-mix(in oklab, var(--color-text) 90%, transparent);
+  --color-heading-80: color-mix(in oklab, var(--color-950) 80%, transparent);
+  --color-accent-10: color-mix(in oklab, var(--color-accent) 10%, transparent);
+  --color-accent-15: color-mix(in oklab, var(--color-accent) 15%, transparent);
+  --color-accent-30: color-mix(in oklab, var(--color-accent) 30%, transparent);
+  --color-accent-40: color-mix(in oklab, var(--color-accent) 40%, transparent);
+  --color-accent-90: color-mix(in oklab, var(--color-accent) 90%, transparent);
+  --color-accent-soft: color-mix(in oklab, var(--color-accent) 18%, white);
+
+  --white-10: rgba(255, 255, 255, 0.1);
+  --white-30: rgba(255, 255, 255, 0.3);
+  --white-35: rgba(255, 255, 255, 0.35);
+  --white-40: rgba(255, 255, 255, 0.4);
+  --white-45: rgba(255, 255, 255, 0.45);
+  --white-60: rgba(255, 255, 255, 0.6);
+  --white-65: rgba(255, 255, 255, 0.65);
+  --white-70: rgba(255, 255, 255, 0.7);
+  --white-75: rgba(255, 255, 255, 0.75);
+  --white-80: rgba(255, 255, 255, 0.8);
+  --white-85: rgba(255, 255, 255, 0.85);
+  --white-90: rgba(255, 255, 255, 0.9);
+
+  --overlay-light: rgba(0, 0, 0, 0.1);
+  --overlay-medium: rgba(0, 0, 0, 0.35);
+  --overlay-brand: rgba(21, 12, 15, 0.35);
+  --overlay-brand-strong: rgba(21, 12, 15, 0.45);
+  --overlay-glass: rgba(251, 241, 235, 0.72);
+
+  /* ---------- Typography ---------- */
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-base: 15px;
+  --fs-lg: 16px;
+  --fs-lg-plus: 17px;
+  --fs-xl: 18px;
+  --fs-2xl: 20px;
+  --fs-3xl: 22px;
+  --fs-4xl: 24px;
+  --fs-5xl: 26px;
+  --fs-6xl: 28px;
+  --fs-7xl: 30px;
+  --fs-8xl: 32px;
+  --fs-9xl: 34px;
+  --fs-10xl: 36px;
+  --fs-11xl: 40px;
+  --fs-12xl: 44px;
+  --fs-13xl: 46px;
+  --fs-14xl: 48px;
+  --fs-15xl: 54px;
+  --fs-16xl: 56px;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+  --fw-black: 900;
+
+  --lh-none: 1;
+  --lh-display: 1.05;
+  --lh-tight: 1.25;
+  --lh-snug: 1.375;
+  --lh-relaxed: 1.625;
+
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.025em;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 12px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 18px;
+  --radius-2xl: 20px;
+  --radius-3xl: 22px;
+  --radius-full: 9999px;
+
+  /* ---------- Spacing (4px scale) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* ---------- Sizes ---------- */
+  --icon-xs: 14px;
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --control-sm: 34px;
+  --control-md: 36px;
+  --control-lg: 40px;
+  --control-xl: 44px;
+  --container-max: 1280px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-pill: 0 2px 5px rgba(0, 0, 0, 0.15);
+  --shadow-card-sm: 0 8px 20px rgba(21, 12, 15, 0.06);
+  --shadow-card: 0 10px 26px rgba(21, 12, 15, 0.08);
+  --shadow-card-lg: 0 12px 30px rgba(21, 12, 15, 0.08);
+  --shadow-float: 0 16px 40px rgba(21, 12, 15, 0.16);
+  --shadow-gallery: 0 22px 55px rgba(21, 12, 15, 0.12);
+  --shadow-modal: 0 24px 60px rgba(21, 12, 15, 0.28);
+  --shadow-dialog: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --shadow-popover: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --shadow-base: 0 10px 0 rgba(0, 0, 0, 0.06);
+  --shadow-base-accent: 0 12px 0 rgba(138, 33, 84, 0.08);
+
+  /* ---------- Blur ---------- */
+  --blur-xs: 1px;
+  --blur-sm: 4px;
+  --blur-md: 8px;
+  --blur-lg: 10px;
+  --blur-glass: 12px;
+
+  /* ---------- Motion ---------- */
+  --duration-fast: 140ms;
+  --duration-base: 150ms;
+  --duration-medium: 200ms;
+  --duration-slow: 300ms;
+  --duration-slower: 500ms;
+  --ease-standard: ease;
+  --ease-in-out: ease-in-out;
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+  /* ---------- Layers ---------- */
+  --z-raised: 5;
+  --z-content: 10;
+  --z-sticky: 50;
+  --z-cart-bar: 60;
+  --z-overlay: 60;
+  --z-menu-backdrop: 70;
+  --z-menu: 75;
+  --z-header: 80;
+  --z-modal: 90;
+  --z-dialog: 9999;
+
+  /* ---------- Layout set at runtime by JS ---------- */
+  --actionContainer-height: 0px;
+  --mobileCartBar-height: 0px;
+  --header-height: 108px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-height: 116px;
+  }
+}
